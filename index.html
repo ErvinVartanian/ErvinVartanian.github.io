@@ -43,6 +43,10 @@
 				.posts { grid-template-columns: 1fr; }
 				.posts > article { padding: 2rem !important; }
 			}
+			/* Phones and tablets: keep titles clear of the Menu button */
+			@media screen and (max-width: 980px) {
+				.tab-panel > .post.featured { padding-top: 6rem !important; }
+			}
 		</style>
 	</head>
 	<body class="is-preload">
@@ -86,26 +90,26 @@
 				<div class="tab-panel show" id="tab-sql">
 					<article class="post featured">
 						<header class="major">
-							<h2>SQL<br />Projects</h2>
+							<h2>SQL <br />Projects</h2>
 							<p>Cleaning messy data and turning it into insights with MySQL, from data cleaning and exploratory analysis.</p>
 						</header>
 					</article>
 					<section class="posts">
 						<article>
-							<header><h2><a href="#">Exploratory Data: S&P 500</a></h2></header>
-							<a href="#" class="image fit"><img src="images/s&p500.jpg" alt="" /></a>
+							<header><h2><a href="https://github.com/ErvinVartanian/SQL-Projects/blob/main/Stock%20Exploratory%20Project.sql" target="_blank">Exploratory Data: S&P 500</a></h2></header>
+							<a href="https://github.com/ErvinVartanian/SQL-Projects/blob/main/Stock%20Exploratory%20Project.sql" target="_blank" class="image fit"><img src="images/s&p500.jpg" alt="" /></a>
 							<p>Analyzed daily prices for about 500 stocks in MySQL, comparing price trends, trading volume and daily volatility across tickers like AAPL, AMZN and MSFT.</p>
 							<ul class="actions special"><li><a href="https://github.com/ErvinVartanian/SQL-Projects/blob/main/Stock%20Exploratory%20Project.sql" target="_blank" class="button">View Project</a></li></ul>
 						</article>
 						<article>
-							<header><h2><a href="#">Data Cleaning: Layoffs</a></h2></header>
-							<a href="#" class="image fit"><img src="images/datacleaning.jpg" alt="" /></a>
+							<header><h2><a href="https://github.com/ErvinVartanian/SQL-Projects/blob/main/Data%20Cleaning%20SQL%20Project.sql" target="_blank">Data Cleaning: Layoffs</a></h2></header>
+							<a href="https://github.com/ErvinVartanian/SQL-Projects/blob/main/Data%20Cleaning%20SQL%20Project.sql" target="_blank" class="image fit"><img src="images/datacleaning.jpg" alt="" /></a>
 							<p>Cleaned a global tech layoffs dataset in MySQL by removing duplicates with window functions, standardizing company, industry, country and date fields, filling missing industries, and dropping unusable rows.</p>
 							<ul class="actions special"><li><a href="https://github.com/ErvinVartanian/SQL-Projects/blob/main/Data%20Cleaning%20SQL%20Project.sql" target="_blank" class="button">View Project</a></li></ul>
 						</article>
 						<article>
-							<header><h2><a href="#">Exploratory Data: Layoffs </a></h2></header>
-							<a href="#" class="image fit"><img src="images/exploratorydata.jpg" alt="" /></a>
+							<header><h2><a href="https://github.com/ErvinVartanian/SQL-Projects/blob/main/Exploratory%20Data%20Analysis%20SQL%20Project.sql" target="_blank">Exploratory Data: Layoffs </a></h2></header>
+							<a href="https://github.com/ErvinVartanian/SQL-Projects/blob/main/Exploratory%20Data%20Analysis%20SQL%20Project.sql" target="_blank" class="image fit"><img src="images/exploratorydata.jpg" alt="" /></a>
 							<p>Explored the cleaned layoffs dataset in MySQL, breaking down layoffs by company, industry, country and funding stage, tracking monthly trends with rolling totals, and ranking the top 5 companies by layoffs each year.</p>
 							<ul class="actions special"><li><a href="https://github.com/ErvinVartanian/SQL-Projects/blob/main/Exploratory%20Data%20Analysis%20SQL%20Project.sql" target="_blank" class="button">View Project</a></li></ul>
 						</article>
@@ -116,32 +120,32 @@
 				<div class="tab-panel" id="tab-tableau">
 					<article class="post featured">
 						<header class="major">
-							<h2>Tableau<br />Projects</h2>
+							<h2>Tableau <br />Projects</h2>
 							<p>Interactive Tableau dashboards that turn raw data into clear visual insights, from Airbnb rental trends to regional TB and HIV health data.</p>
 						</header>
 					</article>
 					<section class="posts">
 						<article>
-							<header><h2><a href="#">Nvidia Valuation Dashboard </a></h2></header>
-							<a href="#" class="image fit"><img src="images/nvda.jpg" alt="" /></a>
+							<header><h2><a href="https://public.tableau.com/app/profile/ervin.vartanian/viz/ISNVIDIACHEAPAForwardAndReverseValuation/NVDAWhatspricedIn" target="_blank">Nvidia Valuation Dashboard </a></h2></header>
+							<a href="https://public.tableau.com/app/profile/ervin.vartanian/viz/ISNVIDIACHEAPAForwardAndReverseValuation/NVDAWhatspricedIn" target="_blank" class="image fit"><img src="images/nvda.jpg" alt="" /></a>
 							<p>Interactive dashboard that values Nvidia two ways: a forward model that estimates fair value from growth and margin assumptions, and a reverse model that shows what growth the current stock price implies.</p>
 							<ul class="actions special"><li><a href="https://public.tableau.com/app/profile/ervin.vartanian/viz/ISNVIDIACHEAPAForwardAndReverseValuation/NVDAWhatspricedIn" target="_blank" class="button">View Project</a></li></ul>
 						</article>
 						<article>
-							<header><h2><a href="#">Brokerage Churning Detector</a></h2></header>
-							<a href="#" class="image fit"><img src="images/churn.jpg" alt="" /></a>
-							<p>Analyzes brokerage trading activity to flag brokers who may be overtrading client accounts to generate commissions, using measures such as turnover rate and cost-to-equity ratio..</p>
+							<header><h2><a href="https://public.tableau.com/app/profile/ervin.vartanian/viz/ChurningDetectionWhichBrokerIsChurningClientAccounts/ChurningIncicatorDashboard" target="_blank">Brokerage Churning Detector</a></h2></header>
+							<a href="https://public.tableau.com/app/profile/ervin.vartanian/viz/ChurningDetectionWhichBrokerIsChurningClientAccounts/ChurningIncicatorDashboard" target="_blank" class="image fit"><img src="images/churn.jpg" alt="" /></a>
+							<p>Analyzes brokerage trading activity to flag brokers who may be overtrading client accounts to generate commissions, using measures such as turnover rate and cost-to-equity ratio.</p>
 							<ul class="actions special"><li><a href="https://public.tableau.com/app/profile/ervin.vartanian/viz/ChurningDetectionWhichBrokerIsChurningClientAccounts/ChurningIncicatorDashboard" target="_blank" class="button">View Project</a></li></ul>
 						</article>
 						<article>
-							<header><h2><a href="#">Airbnb</a></h2></header>
-							<a href="#" class="image fit"><img src="images/airbnb.jpg" alt="" /></a>
+							<header><h2><a href="https://public.tableau.com/app/profile/ervin.vartanian/viz/AirbnbFullProject_17973728967050/Dashboard1" target="_blank">Airbnb</a></h2></header>
+							<a href="https://public.tableau.com/app/profile/ervin.vartanian/viz/AirbnbFullProject_17973728967050/Dashboard1" target="_blank" class="image fit"><img src="images/airbnb.jpg" alt="" /></a>
 							<p>Built an interactive Tableau dashboard of Airbnb listings that shows pricing, revenue and location trends across neighborhoods.</p>
 							<ul class="actions special"><li><a href="https://public.tableau.com/app/profile/ervin.vartanian/viz/AirbnbFullProject_17973728967050/Dashboard1" target="_blank" class="button">View Project</a></li></ul>
 						</article>
 						<article>
-							<header><h2><a href="#">TB Case Study</a></h2></header>
-							<a href="#" class="image fit"><img src="images/tb.jpg" alt="" /></a>
+							<header><h2><a href="https://public.tableau.com/app/profile/ervin.vartanian/viz/TableauProjectBinsCalculatedfieldsFilters/Dashboard1" target="_blank">TB Case Study</a></h2></header>
+							<a href="https://public.tableau.com/app/profile/ervin.vartanian/viz/TableauProjectBinsCalculatedfieldsFilters/Dashboard1" target="_blank" class="image fit"><img src="images/tb.jpg" alt="" /></a>
 							<p>Visualized tuberculosis cases by region over time in Tableau, showing how HIV co-infection affects TB rates.</p>
 							<ul class="actions special"><li><a href="https://public.tableau.com/app/profile/ervin.vartanian/viz/TableauProjectBinsCalculatedfieldsFilters/Dashboard1" target="_blank" class="button">View Project</a></li></ul>
 						</article>
@@ -152,20 +156,20 @@
 				<div class="tab-panel" id="tab-fundamental">
 					<article class="post featured">
 						<header class="major">
-							<h2>Fundamental<br />Analysis</h2>
+							<h2>Fundamental <br />Analysis</h2>
 							<p>Fundamental analysis of growth companies, breaking down their financial statements, revenue growth, profitability and key ratios to assess business performance.</p>
 						</header>
 					</article>
 					<section class="posts">
 						<article>
-							<header><h2><a href="#">Palantir Vs Snowflake</a></h2></header>
-							<a href="#" class="image fit"><img src="images/palantir.jpg" alt="" /></a>
+							<header><h2><a href="https://github.com/ErvinVartanian/Fundamental-Analysis-Palantir" target="_blank">Palantir Vs Snowflake</a></h2></header>
+							<a href="https://github.com/ErvinVartanian/Fundamental-Analysis-Palantir" target="_blank" class="image fit"><img src="images/palantir.jpg" alt="" /></a>
 							<p>A fundamental analysis of Palantir (PLTR) against its direct competitor Snowflake (SNOW), based on their 2023 10-K filings. It covers the income statement, balance sheet and cash flow statement, plus key financial ratios.</p>
 							<ul class="actions special"><li><a href="https://github.com/ErvinVartanian/Fundamental-Analysis-Palantir" target="_blank" class="button">View Project</a></li></ul>
 						</article>
 						<article>
-							<header><h2><a href="#">Modern Day Brokerages </a></h2></header>
-							<a href="#" class="image fit"><img src="images/brokerage.jpg" alt="" /></a>
+							<header><h2><a href="https://github.com/ErvinVartanian/Fundamental-Analysis-Modern-Day-Brokerages" target="_blank">Modern Day Brokerages </a></h2></header>
+							<a href="https://github.com/ErvinVartanian/Fundamental-Analysis-Modern-Day-Brokerages" target="_blank" class="image fit"><img src="images/brokerage.jpg" alt="" /></a>
 							<p>A research paper on how securities brokerages have changed, from the 24 brokers who signed the Buttonwood Agreement in 1792 to today's app-based platforms. It uses fundamental analysis of SoFi and Robinhood's earnings reports, 10-K filings and earnings calls to compare their growth strategies.</p>
 							<ul class="actions special"><li><a href="https://github.com/ErvinVartanian/Fundamental-Analysis-Modern-Day-Brokerages" target="_blank" class="button">View Project</a></li></ul>
 						</article>
@@ -176,20 +180,20 @@
 				<div class="tab-panel" id="tab-excel">
 					<article class="post featured">
 						<header class="major">
-							<h2>Excel<br />Projects</h2>
+							<h2>Excel <br />Projects</h2>
 							<p>Turning raw data into business decisions.</p>
 						</header>
 					</article>
 					<section class="posts">
 						<article>
-							<header><h2><a href="#">Bike Sales Dashboard</a></h2></header>
-							<a href="#" class="image fit"><img src="images/bikesales.jpg" alt="" /></a>
+							<header><h2><a href="https://github.com/ErvinVartanian/Excel-Project-Bike-Sales-Dashboard" target="_blank">Bike Sales Dashboard</a></h2></header>
+							<a href="https://github.com/ErvinVartanian/Excel-Project-Bike-Sales-Dashboard" target="_blank" class="image fit"><img src="images/bikesales.jpg" alt="" /></a>
 							<p>Interactive Excel dashboard analyzing bike purchasing trends across age, income, marital status, and commuting distance to identify key customer segments and support data-driven marketing.</p>
 							<ul class="actions special"><li><a href="https://github.com/ErvinVartanian/Excel-Project-Bike-Sales-Dashboard" target="_blank" class="button">View Project</a></li></ul>
 						</article>
 						<article>
-							<header><h2><a href="#">Winery Sales Projection</a></h2></header>
-							<a href="#" class="image fit"><img src="images/winery.jpg" alt="" /></a>
+							<header><h2><a href="https://github.com/ErvinVartanian/Excel-Project-Winery-Project-Point-of-deminishing-return-" target="_blank">Winery Sales Projection</a></h2></header>
+							<a href="https://github.com/ErvinVartanian/Excel-Project-Winery-Project-Point-of-deminishing-return-" target="_blank" class="image fit"><img src="images/winery.jpg" alt="" /></a>
 							<p>Excel model for forecasting winery sales based on historical data.</p>
 							<ul class="actions special"><li><a href="https://github.com/ErvinVartanian/Excel-Project-Winery-Project-Point-of-deminishing-return-" target="_blank" class="button">View Project</a></li></ul>
 						</article>
@@ -200,10 +204,10 @@
 				<div class="tab-panel" id="tab-consulting">
 					<article class="post featured">
 						<header class="major">
-							<h2>Consulting<br />Project</h2>
+							<h2>Consulting <br />Project</h2>
 							<p>Saffron Cowboy · Supply Chain &amp; Sourcing Consultant</p>
 						</header>
-						<a href="#" class="image main"><img src="images/cowboy.jpg" alt="" /></a>
+						<a href="https://github.com/ErvinVartanian/Supply-Chain-Consulting-Project" target="_blank" class="image main"><img src="images/cowboy.jpg" alt="" /></a>
 						<p>Saffron Cowboy, a small coffee brand, bought its packaging and merchandise through domestic resellers and paid middleman markups. I found and vetted overseas manufacturers. Also modeled (worst-case, most-probable and best-case costs) to lower COGS before the brand opens its first brick and mortar store.</p>
 						<ul class="actions special">
 							<li><a href="https://github.com/ErvinVartanian/Supply-Chain-Consulting-Project" target="_blank" class="button large">View Project</a></li>
@@ -224,7 +228,7 @@
 						<h3>Social</h3>
 						<ul class="icons alt">
 							<li><a href="https://www.linkedin.com/in/ervin-vartanian-mba-9a7463194/" target="_blank" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-							<li><a href="https://github.com/Ervin Vartanian" target="_blank" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+							<li><a href="https://github.com/ErvinVartanian" target="_blank" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
 						</ul>
 					</section>
 				</section>
@@ -246,23 +250,29 @@
 		<script src="assets/js/util.js"></script>
 		<script src="assets/js/main.js"></script>
 
-		<!-- Tab switching -->
+		<!-- Tab switching (works in the desktop bar and the phone menu) -->
 		<script>
 			document.addEventListener('click', function (e) {
 				var link = e.target.closest('a[data-tab]');
 				if (!link) return;
 				e.preventDefault();
+				e.stopPropagation();
 				var tab = link.getAttribute('data-tab');
+				var inPhoneMenu = !!link.closest('#navPanel');
 
 				document.querySelectorAll('.tab-panel').forEach(function (p) {
 					p.classList.toggle('show', p.id === 'tab-' + tab);
 				});
-				document.querySelectorAll('#nav .links li').forEach(function (li) {
-					var a = li.querySelector('a');
-					li.classList.toggle('active', a.getAttribute('data-tab') === tab);
+				document.querySelectorAll('a[data-tab]').forEach(function (a) {
+					a.parentElement.classList.toggle('active', a.getAttribute('data-tab') === tab);
 				});
-				document.body.classList.remove('is-navPanel-visible');
-			});
+
+				/* On phones: close the menu and jump to the projects */
+				if (inPhoneMenu) {
+					document.body.classList.remove('is-navPanel-visible');
+					document.getElementById('main').scrollIntoView();
+				}
+			}, true); /* true = run before the phone menu blocks the tap */
 		</script>
 
 	</body>
